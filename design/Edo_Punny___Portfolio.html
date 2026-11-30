@@ -1,0 +1,703 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Komang Edo Wiradana — Modelite.ga | Game Asset Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c4926966c51b3836===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#C4F400',
+        'on-accent-lime': '#161E00',
+        'accent-purple': '#7A3BFF',
+        'on-accent-purple': '#FFFFFF',
+        'accent-sky': '#3DB5F4',
+        'on-accent-sky': '#001E2E',
+        'accent-coral': '#FF5449',
+        'on-accent-coral': '#2A2A2A',
+        'light-primary': '#6108E6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7A3BFF',
+        'light-on-primary-container': '#F1E8FF',
+        'light-secondary': '#516600',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C1F100',
+        'light-on-secondary-container': '#546B00',
+        'light-tertiary': '#00587D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00729F',
+        'light-on-tertiary-container': '#DBEFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF7FF',
+        'light-on-background': '#1D1A25',
+        'light-surface': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F1FF',
+        'light-surface-container': '#F3EBFB',
+        'light-surface-container-high': '#EDE5F5',
+        'light-surface-container-highest': '#E7E0EF',
+        'light-on-surface': '#1D1A25',
+        'light-on-surface-variant': '#494456',
+        'light-outline': '#7B7488',
+        'light-outline-variant': '#CBC3D9',
+        'dark-primary': '#CFBCFF',
+        'dark-on-primary': '#3A0092',
+        'dark-primary-container': '#7A3BFF',
+        'dark-on-primary-container': '#F1E8FF',
+        'dark-secondary': '#C4F400',
+        'dark-on-secondary': '#283500',
+        'dark-secondary-container': '#516600',
+        'dark-on-secondary-container': '#DBFF6D',
+        'dark-tertiary': '#84CFFF',
+        'dark-on-tertiary': '#00344C',
+        'dark-tertiary-container': '#00729F',
+        'dark-on-tertiary-container': '#DBEFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F0D17',
+        'dark-on-background': '#E7E0EF',
+        'dark-surface': '#15121C',
+        'dark-surface-container-lowest': '#0F0D17',
+        'dark-surface-container-low': '#1D1A25',
+        'dark-surface-container': '#211E29',
+        'dark-surface-container-high': '#2C2834',
+        'dark-surface-container-highest': '#37333F',
+        'dark-on-surface': '#E7E0EF',
+        'dark-on-surface-variant': '#CBC3D9',
+        'dark-outline': '#958DA2',
+        'dark-outline-variant': '#494456',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Permanent Marker"', 'sans-serif'],
+        'headline': ['"Permanent Marker"', 'sans-serif'],
+        'title': ['"Spline Sans"', 'sans-serif'],
+        'body': ['"Spline Sans"', 'sans-serif'],
+        'label': ['"Spline Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&amp;family=Sometype+Mono:wght@500&amp;family=Spline+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-surface font-body antialiased selection:bg-accent-lime selection:text-on-accent-lime">
+  <div class="min-h-screen relative overflow-x-hidden flex flex-col">
+
+    <!-- Decorative Organic Top-Left Purple Blob -->
+    <svg class="pointer-events-none absolute top-0 left-0 w-72 h-44 text-accent-purple opacity-90 -z-0" viewBox="0 0 320 180" fill="none" aria-hidden="true">
+      <path d="M0 0H295C275 48 232 82 168 88C108 94 72 135 28 168C14 178 4 180 0 180V0Z" fill="currentColor"></path>
+      <circle cx="242" cy="108" r="7" fill="currentColor"></circle>
+      <path d="M180 116C194 110 208 112 214 122" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Top-Right Coral Loop & Lime Sparkle -->
+    <svg class="pointer-events-none absolute top-28 right-4 md:right-12 w-36 h-36 text-accent-coral opacity-55 -z-0" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+      <path d="M22 92C38 42 74 28 84 58C92 82 54 96 58 64C62 32 104 20 124 44" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+      <circle cx="114" cy="96" r="5" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Decorative Organic Mid-Left Sky Splash -->
+    <svg class="pointer-events-none absolute top-96 left-0 w-44 h-40 text-accent-sky opacity-75 -z-0 hidden md:block" viewBox="0 0 180 160" fill="none" aria-hidden="true">
+      <path d="M0 16C44 10 82 32 94 68C104 98 136 106 164 134C140 152 84 160 0 160V16Z" fill="currentColor"></path>
+      <circle cx="122" cy="52" r="5" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Mid-Page Right Lime Zigzag & Purple Dot Cluster (tucks behind Showreel/Projects gap) -->
+    <svg class="pointer-events-none absolute top-[34%] right-0 w-44 h-44 text-accent-lime opacity-50 -z-0" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+      <path d="M28 32L58 54L30 80L66 104L36 132" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      <circle cx="112" cy="54" r="6" fill="currentColor"></circle>
+      <circle cx="96" cy="124" r="4" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Featured Projects Left Coral Spark & Loop (partially overlapped by card) -->
+    <svg class="pointer-events-none absolute top-[48%] left-0 w-48 h-48 text-accent-coral opacity-55 -z-0" viewBox="0 0 190 190" fill="none" aria-hidden="true">
+      <path d="M-8 52C36 32 76 62 118 44C144 32 162 52 174 72" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+      <path d="M24 118L36 106L48 122L64 108L76 126" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+      <circle cx="42" cy="152" r="5" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Featured Projects Right Purple Splash & Scribble (partially overlapped by card) -->
+    <svg class="pointer-events-none absolute top-[56%] right-0 w-52 h-52 text-accent-purple opacity-65 -z-0" viewBox="0 0 210 210" fill="none" aria-hidden="true">
+      <path d="M210 24C164 28 134 56 128 96C122 134 92 154 58 176C94 192 152 196 210 196V24Z" fill="currentColor"></path>
+      <path d="M24 64C48 44 82 54 74 82C66 108 36 96 52 72" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Skills & About Me Left Lime & Sky Scribble (tucks behind About Me left edge) -->
+    <svg class="pointer-events-none absolute top-[72%] left-0 w-52 h-52 text-accent-lime opacity-50 -z-0" viewBox="0 0 210 210" fill="none" aria-hidden="true">
+      <path d="M-10 40C30 22 52 68 88 50C122 32 142 74 176 56" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path>
+      <path d="M36 118L44 134L62 136L49 148L52 166L36 157L20 166L23 148L10 136L28 134L36 118Z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"></path>
+      <circle cx="94" cy="144" r="5" fill="currentColor"></circle>
+    </svg>
+
+    <!-- About Me Right Coral Loop & Star (partially overlapped by About Me right edge) -->
+    <svg class="pointer-events-none absolute bottom-56 right-2 md:right-6 w-44 h-44 text-accent-coral opacity-55 -z-0" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+      <path d="M22 128C46 72 96 56 108 92C118 122 74 134 80 96C86 58 134 42 160 68" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+      <circle cx="136" cy="134" r="6" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Lower-Right Sky Blob & Purple Spiral (tucks behind About Me & Footer) -->
+    <svg class="pointer-events-none absolute bottom-20 right-0 w-52 h-52 text-accent-sky opacity-65 -z-0 hidden md:block" viewBox="0 0 210 210" fill="none" aria-hidden="true">
+      <path d="M210 36C160 42 126 74 118 116C110 154 74 172 42 194C74 208 142 210 210 210V36Z" fill="currentColor"></path>
+      <path d="M48 76C68 58 96 72 86 94C76 116 50 100 68 82" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Lower-Left Purple & Sky Scribble peeking above Footer -->
+    <svg class="pointer-events-none absolute bottom-24 left-4 md:left-10 w-36 h-28 text-accent-purple opacity-55 -z-0" viewBox="0 0 140 110" fill="none" aria-hidden="true">
+      <path d="M12 72C28 32 58 28 54 58C50 86 24 72 40 46C56 20 96 24 114 68" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Top Navigation -->
+    <header class="relative z-10 w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="font-headline text-title-lg text-on-accent-purple tracking-wide hover:opacity-90 transition-opacity duration-state-change">
+        <span data-design-text-token="title-lg">MODELITE.GA</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#top" class="font-label text-label-lg text-accent-lime border-b-2 border-accent-lime pb-gutter-xs">
+          <span data-design-text-token="label-lg">Home</span>
+        </a>
+        <a href="#projects" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">Assets</span>
+        </a>
+        <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">About</span>
+        </a>
+        <a href="#skills" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">Skills</span>
+        </a>
+        <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">Contact</span>
+        </a>
+      </nav>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-accent-purple text-on-accent-purple transition-transform duration-state-change ease-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Collapsible Quick Nav Drawer -->
+    <div id="mobile-nav" class="hidden relative z-20 w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin pb-gutter-md">
+      <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#showreel" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">Asset Showcase</a>
+          <a href="#projects" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">3D &amp; 2D Assets</a>
+          <a href="#skills" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">Services &amp; Skills</a>
+          <a href="#about" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">About Edo</a>
+          <a href="#contact" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">Contact</a>
+        </div>
+        <span class="inline-flex items-center gap-gutter-sm font-label text-label-sm text-accent-lime">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-accent-lime" aria-hidden="true"></span>
+          Modelite.ga — Game Assets for Indie Devs
+        </span>
+      </div>
+    </div>
+
+    <main id="top" class="relative z-10 flex-1 w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl pb-section">
+
+      <!-- HERO SECTION -->
+      <section class="pt-gutter-xl pb-gutter-md">
+        <div class="max-w-3xl mx-auto flex flex-col items-center text-center gap-gutter-md relative">
+
+          <!-- Floating Speech Bubble -->
+          <div class="hidden sm:block absolute -top-2 right-0 md:-right-8 z-20 bg-accent-sky text-on-accent-sky px-gutter-md py-gutter-sm rounded-xl shadow-lg max-w-44 rotate-3">
+            <p data-design-text-token="label-md" class="font-headline text-label-md leading-tight text-center">
+              INDIE GAME ASSETS MADE EASY!
+            </p>
+          </div>
+
+          <div class="flex items-end justify-center gap-gutter-md">
+            <div class="flex flex-col items-start">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface ml-gutter-xs">Hey,</span>
+              <div class="flex items-center gap-gutter-sm">
+                <svg class="w-6 h-6 text-dark-on-surface-variant -mt-2" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <path d="M4 4C4 14 10 20 22 20M22 20L17 15M22 20L17 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface">I&#39;m</span>
+              </div>
+            </div>
+            <!-- Crown Doodle -->
+            <svg class="w-10 h-10 text-accent-lime mb-gutter-xs" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M6 30L10 12L19 22L28 9L34 26L6 30Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+
+          <div class="relative inline-flex flex-col items-center">
+            <!-- Decorative Star & Lightning -->
+            <svg class="hidden sm:block absolute -left-12 top-2 w-7 h-7 text-accent-lime" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+              <path d="M16 2L19.8 11.2L29.5 12.1L22.1 18.6L24.3 28.2L16 23.1L7.7 28.2L9.9 18.6L2.5 12.1L12.2 11.2L16 2Z"></path>
+            </svg>
+            <svg class="hidden sm:block absolute -right-12 bottom-4 w-7 h-7 text-accent-coral" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+              <path d="M18 2L6 18H15L13 30L26 14H17L18 2Z"></path>
+            </svg>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface uppercase tracking-wide text-balance">
+              EDO WIRADANA
+            </h1>
+            <!-- Hand-drawn Lime Underline -->
+            <svg class="w-64 md:w-96 h-5 text-accent-lime -mt-1" viewBox="0 0 360 20" fill="none" aria-hidden="true">
+              <path d="M4 14C92 6 226 3 354 9" stroke="currentColor" stroke-width="6" stroke-linecap="round"></path>
+            </svg>
+          </div>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface flex flex-wrap items-center justify-center gap-gutter-sm text-pretty">
+            <span>I Komang Edo Wiradana</span>
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-accent-lime" aria-hidden="true"></span>
+            <span>Game Assets Store</span>
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-accent-lime" aria-hidden="true"></span>
+            <span>3D &amp; 2D Models</span>
+          </p>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
+            Indie game production has been a breeze since Modelite.ga opened up — offering easy-to-use, modify-able 3D models, 2D assets, textures, and copyright-free sound FX.
+          </p>
+
+          <!-- Hero CTAs -->
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#projects" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent-lime text-on-accent-lime font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime focus-visible:ring-offset-2 focus-visible:ring-offset-dark-background">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">shopping_bag</span>
+              <span data-design-text-token="label-lg">Buy Asset Bundles</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#showreel" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-accent-lime hover:text-accent-lime focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-purple">
+              <span data-design-text-token="label-lg">Try Modify-able Models</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Scroll Down Cue -->
+        <div class="mt-gutter-xl flex items-center justify-center gap-gutter-sm text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mouse</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Scroll Down</span>
+        </div>
+      </section>
+
+      <!-- SHOWREEL / MODELITE.GA SPOTLIGHT -->
+      <section id="showreel" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-accent-purple" aria-hidden="true">star</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">
+                ASSET REEL
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose">
+              Quick previews of ready-to-drop 3D models, 2D sprites, PBR textures, and copyright-free sound FX built for indie game developers.
+            </p>
+            <div>
+              <button type="button" onclick="document.getElementById(&#39;showreel-modal&#39;).classList.remove(&#39;hidden&#39;)" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-accent-lime hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime rounded-sm">
+                <span data-design-text-token="label-lg">Preview Asset Reel</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_circle</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <button type="button" onclick="document.getElementById(&#39;showreel-modal&#39;).classList.remove(&#39;hidden&#39;)" aria-label="Play Modelite.ga Asset Showcase Reel" class="group relative w-full aspect-[16/9] rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAknYxLyac3AkX_7GFvIBvcOcmYKmJfPaqLwCIv63gfF2ovnw2NSQdxxfiwo8KZn8-J_nfGX_IIm3AAoj87gzW_XLwTLNjvEj-p_dP2Lsch-C6PW4skA_EmNPRufXClcrKu43U8yt_jPz_PQglAX85qI12e0aj-bfj65F938ElK9bkY7xxrCDuppZ6O5x_RxN1AxtLpsi3diNLzhiuHacKe0i2nTYS64UuFY-scLt4aUj4lTIfNqJvYzw" alt="Stylized 3D game environment showcase from Modelite.ga" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="3344031808232edd===../../images/showreel_banner.jpg">
+              <div class="absolute inset-0 bg-dark-background/25 flex items-center justify-center">
+                <span class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-accent-lime text-on-accent-lime shadow-lg transition-transform duration-state-change ease-state-change group-hover:scale-110">
+                  <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED ASSETS SECTION -->
+      <section id="projects" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">
+              FEATURED ASSETS
+            </h2>
+            <svg class="w-10 h-4 text-accent-purple hidden sm:block" viewBox="0 0 48 16" fill="none" aria-hidden="true">
+              <path d="M2 10C10 2 18 14 26 6C34 -2 40 12 46 6" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+          </div>
+
+          <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent-lime hover:underline">
+            <span data-design-text-token="label-md">Bundle Discounts</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Asset 1 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBv7xLMZm3XSNM9zM0Qv6XaKoSkTPbVN2zVCeWSw21ZKZ7uH56i2fvVeZKzKkXJklDdLrIyX102y7dpHwfjU3oy85WjL6r2ZUOgdVRKllFxT1ry2-ZZ8G_9Ph8fHIpCRwyLMhziKhKhapcIp2wEmMamhIx3xqCndAAV16PoJNjg8Ku5tj-qWx-ho1y0HcBvABYCdWfizVRMvLuj5TDxNEX_wgsMHNcaw8Jsx1p8l13u950097CTa0nB8RbQJzDRI4y3" alt="Shattered Crown modular 3D ruin environment kit" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="072455a26eb93bba===../../images/project_shattered_crown.jpg">
+            </div>
+            <header class="p-gutter-md flex items-center justify-between gap-gutter-sm mt-auto">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">SHATTERED CROWN</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">3D Environment Kit</p>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant group-hover:text-accent-lime transition-colors duration-state-change" aria-hidden="true">north_east</span>
+            </header>
+          </a>
+
+          <!-- Asset 2 -->
+          <a href="#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4XzIBz3EsG3P3_iecj9Z8AMAoeExTCsjB4pYwWijpAM1_JwAk4YLuiPdnLHYSzJ1Ur5RoGUPaIqx1T6Wby_luScDTLyDSqJe_MxulMUVBRKjZptzhKnsqRND4LrBRPmeGVOXrzJVomIvIMWLapxluRQLVGGBTW2lex9RftMaCy2Q10z9tRMPEfumuravGtjdeCfRELODkqlbtTBviv3iDvcLOoz2moktA5LxUKvWBYV15scwzzi2lmdPa7R2sZA" alt="Clockwork Owl modify-able 3D character model" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="aea410867158561d===../../images/project_clockwork_owl.jpg">
+            </div>
+            <header class="p-gutter-md flex items-center justify-between gap-gutter-sm mt-auto">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">CLOCKWORK OWL</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Modify-able 3D Model</p>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant group-hover:text-accent-lime transition-colors duration-state-change" aria-hidden="true">north_east</span>
+            </header>
+          </a>
+
+          <!-- Asset 3 -->
+          <a href="#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxo34UWP78-J-j4ZU88Twz9BtY_7UN4fuKavQkJKpYlAO55GHqRgdL4TvDHBg51Ukn7FlV8MsvkyGjfUIgOL71bS1GN_AaTCl1h7oq1Z8An77QaoZoyl4IOXxyVE5_5v0V0bLtK49-dr6czbOcP0jdSuxBn7FRqRr7Tq7cpoL4Tk3oAswm-yTqkGGc1w0WGsc1r7WSzkkvPc3Yq0yIjY6kmmSvD5JD4yS_4ZwHkTs4d-KkbNuglpJw1k_tJA" alt="Neon Fable 2D game art and sprite pack" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="da59c2cd2456e83e===../../images/project_neon_fable.jpg">
+            </div>
+            <header class="p-gutter-md flex items-center justify-between gap-gutter-sm mt-auto">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">NEON FABLE</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">2D Assets &amp; Sprites</p>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant group-hover:text-accent-lime transition-colors duration-state-change" aria-hidden="true">north_east</span>
+            </header>
+          </a>
+
+          <!-- Asset 4 -->
+          <a href="#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD25fpzSWvuMcDQO4oucDbChGBSjYKJtP5aepMtt6fiiWHFhmtYS03RwQCJmmgXCjLpMW6zLMXcYUxqZpmJoU3FSplYF01IsMILc5ZQhRr76uS9Wq6aGNnZrfNrzsvqoeGE9lUx3J1bO9ZqOqaTPdiCu9sUjdLqD1GY1arAsMB_2CbHXK5eTDCQdW69eX15FwybNee0IVZOixLnCbAT3BJJhdI1tD8JTfJtbdAO2HGaT5paFGPqbKnqu0a0kGY" alt="Moss Hollow stylized PBR textures and copyright-free sound FX pack" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="a7c78a01d8a0b32a===../../images/project_moss_hollow.jpg">
+            </div>
+            <header class="p-gutter-md flex items-center justify-between gap-gutter-sm mt-auto">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">MOSS HOLLOW</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Textures &amp; Sound FX</p>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant group-hover:text-accent-lime transition-colors duration-state-change" aria-hidden="true">north_east</span>
+            </header>
+          </a>
+        </div>
+      </section>
+
+      <!-- SKILLS & SERVICES ROW -->
+      <section id="skills" class="py-gutter-md flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">
+            SKILLS
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-3 sm:grid-cols-6 gap-gutter-md flex-1 max-w-3xl">
+          <div class="flex flex-col items-center gap-gutter-sm text-center">
+            <div class="w-14 h-14 rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-accent-sky">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">view_in_ar</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">3D Modeling</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-gutter-sm text-center">
+            <div class="w-14 h-14 rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-accent-coral">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">deployed_code</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Clean Topology</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-gutter-sm text-center">
+            <div class="w-14 h-14 rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">texture</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">PBR Textures</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-gutter-sm text-center">
+            <div class="w-14 h-14 rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-accent-lime">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">brush</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">2D Game Assets</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-gutter-sm text-center">
+            <div class="w-14 h-14 rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-accent-sky">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">tune</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Modify-able</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-gutter-sm text-center">
+            <div class="w-14 h-14 rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">graphic_eq</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Royalty-Free SFX</span>
+          </div>
+        </div>
+
+        <!-- Decorative Purple Swirl -->
+        
+      </section>
+
+      <!-- ABOUT ME SECTION -->
+      <section id="about" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <div class="lg:col-span-5">
+            <div class="aspect-[4/3] w-full rounded-md overflow-hidden border border-dark-outline-variant bg-accent-lime">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWzOAHvnvRV4xsVNPR7BVKdxwzpK3-6xgvWvINnXXSEk8q0YTguRLSHMXiGxxPpM6zb65IZ-wSLaMlAGn9V4t7yyHFDABR3Wx1ndeZ01KACpMMLZwjuUaOPvCOS6XdeRRVJZqiLer10Xu2MAXStoFHYGT9SeBgCGBxLGs95pEZxniEP4UaeXscuZp9KHvh4zRy4ECclbSYPaO52-4IfIB9c1o-eYGE6I5wg3BBGhadn5kdZATo" alt="Expressive ink sketch portrait of I Komang Edo Wiradana on an acid lime background" class="w-full h-full object-cover" data-stitch-original-src="50a8b401f6603df6===../../images/about_sketch.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">
+              ABOUT ME
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
+              I&#39;m I Komang Edo Wiradana — a Business student (Basic Programming for Business) and creator of Modelite.ga. I specialize in game asset modeling with clean, professional topology and rich texture details, alongside modify-able 2D models and copyright-free sound FX built to save indie developers time.
+            </p>
+            <div>
+              <a href="#contact" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-accent-lime hover:underline">
+                <span data-design-text-token="label-lg">Get in Touch</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_circle_right</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Endorsements Strip -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg pt-gutter-md border-t border-dark-outline-variant">
+          <blockquote class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty">
+              &#34;I&#39;ve never seen an asset store page dedicated to what the devs need.&#34;
+            </p>
+            <footer data-design-text-token="label-md" class="font-label text-label-md text-accent-lime">
+              — Indie 3D Dev
+            </footer>
+          </blockquote>
+
+          <blockquote class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty">
+              &#34;Amazing how dedicated they are to making game assets easily modify-able.&#34;
+            </p>
+            <footer data-design-text-token="label-md" class="font-label text-label-md text-accent-sky">
+              — CEO of Game Company
+            </footer>
+          </blockquote>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- CONTACT & SOCIAL LINKS FOOTER -->
+    <footer id="contact" class="relative z-10 border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Contact Details & Social Links -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div>
+              <p data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface uppercase leading-tight">
+                LET&#39;S BUILD<br>
+                YOUR <span class="text-accent-lime underline decoration-accent-purple decoration-wavy underline-offset-4">GAME!</span>
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant mt-gutter-sm text-pretty max-w-prose">
+                Need custom 3D models, modify-able game assets, or bundle licensing for your indie studio? Send a message anytime.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <a href="mailto:edo.wiradana@modelite.ga" class="inline-flex items-center gap-gutter-md font-body text-body-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg text-accent-lime" aria-hidden="true">mail</span>
+                <span data-design-text-token="body-md">edo.wiradana@modelite.ga</span>
+              </a>
+              <div class="inline-flex items-center gap-gutter-md font-body text-body-md text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-lg text-accent-sky" aria-hidden="true">badge</span>
+                <span data-design-text-token="body-md">I Komang Edo Wiradana • NIM 131620260005</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase tracking-wider">Social Links</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <a href="#projects" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+                  <span data-design-text-token="label-sm">ArtStation</span>
+                </a>
+                <a href="#projects" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">stadia_controller</span>
+                  <span data-design-text-token="label-sm">Itch.io</span>
+                </a>
+                <a href="#showreel" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_display</span>
+                  <span data-design-text-token="label-sm">YouTube</span>
+                </a>
+                <a href="#about" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+                  <span data-design-text-token="label-sm">LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="lg:col-span-7 rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg">
+            <form id="contact-form" onsubmit="event.preventDefault(); document.getElementById(&#39;contact-success&#39;).classList.remove(&#39;hidden&#39;); this.reset();" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Full Name</span>
+                  <input type="text" name="fullName" required placeholder="Alex Rivera" class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Email</span>
+                  <input type="email" name="email" required placeholder="alex@indiedev.io" class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Subject</span>
+                <input type="text" name="subject" required placeholder="Custom 3D Asset Bundle Inquiry" class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Message</span>
+                <textarea name="message" rows="3" required placeholder="Tell me about your game or asset needs..." class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent-lime text-on-accent-lime font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Send Message</span>
+                </button>
+
+                <span id="contact-success" role="status" class="hidden inline-flex items-center gap-gutter-xs font-label text-label-md text-accent-lime">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                  Message sent to Edo!
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Bottom Copyright, Quick Links & Back to Top -->
+        <div class="pt-gutter-lg border-t border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            © 2026 I Komang Edo Wiradana — Modelite.ga. All rights reserved.
+          </span>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#top" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">Home</a>
+            <a href="#projects" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">Assets</a>
+            <a href="#skills" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">Skills</a>
+            <a href="#about" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">About</a>
+          </div>
+
+          <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-accent-lime hover:underline">
+            <span data-design-text-token="label-sm">Back to Top</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Showreel Lightbox Modal (Hidden by default) -->
+    <div id="showreel-modal" class="hidden fixed inset-0 z-50 bg-dark-background/80 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="showreel-modal-title">
+      <div class="w-full max-w-3xl rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h3 id="showreel-modal-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface uppercase">
+            Modelite.ga — Asset Showcase Reel
+          </h3>
+          <button type="button" onclick="document.getElementById(&#39;showreel-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Close showreel modal" class="w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface flex items-center justify-center hover:bg-accent-lime hover:text-on-accent-lime transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="aspect-[16/9] w-full rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container relative">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAknYxLyac3AkX_7GFvIBvcOcmYKmJfPaqLwCIv63gfF2ovnw2NSQdxxfiwo8KZn8-J_nfGX_IIm3AAoj87gzW_XLwTLNjvEj-p_dP2Lsch-C6PW4skA_EmNPRufXClcrKu43U8yt_jPz_PQglAX85qI12e0aj-bfj65F938ElK9bkY7xxrCDuppZ6O5x_RxN1AxtLpsi3diNLzhiuHacKe0i2nTYS64UuFY-scLt4aUj4lTIfNqJvYzw" alt="Showreel video preview frame" class="w-full h-full object-cover" data-stitch-original-src="3344031808232edd===../../images/showreel_banner.jpg">
+          <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md rounded-md bg-dark-background/90 border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Modify-able 3D Models, 2D Assets, PBR Textures &amp; Copyright-Free Sound FX</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-lime">INDIE READY</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "I Komang Edo Wiradana — Modelite.ga",
+  "description": "Indie game asset store and 3D/2D portfolio by I Komang Edo Wiradana, featuring modify-able 3D models, PBR textures, 2D sprites, and royalty-free sound FX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

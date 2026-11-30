@@ -1,0 +1,542 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shattered Crown — Case Study | Modelite.ga</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c4926966c51b3836===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#C4F400',
+        'on-accent-lime': '#161E00',
+        'accent-purple': '#7A3BFF',
+        'on-accent-purple': '#FFFFFF',
+        'accent-sky': '#3DB5F4',
+        'on-accent-sky': '#001E2E',
+        'accent-coral': '#FF5449',
+        'on-accent-coral': '#2A2A2A',
+        'light-primary': '#6108E6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7A3BFF',
+        'light-on-primary-container': '#F1E8FF',
+        'light-secondary': '#516600',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C1F100',
+        'light-on-secondary-container': '#546B00',
+        'light-tertiary': '#00587D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00729F',
+        'light-on-tertiary-container': '#DBEFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF7FF',
+        'light-on-background': '#1D1A25',
+        'light-surface': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F1FF',
+        'light-surface-container': '#F3EBFB',
+        'light-surface-container-high': '#EDE5F5',
+        'light-surface-container-highest': '#E7E0EF',
+        'light-on-surface': '#1D1A25',
+        'light-on-surface-variant': '#494456',
+        'light-outline': '#7B7488',
+        'light-outline-variant': '#CBC3D9',
+        'dark-primary': '#CFBCFF',
+        'dark-on-primary': '#3A0092',
+        'dark-primary-container': '#7A3BFF',
+        'dark-on-primary-container': '#F1E8FF',
+        'dark-secondary': '#C4F400',
+        'dark-on-secondary': '#283500',
+        'dark-secondary-container': '#516600',
+        'dark-on-secondary-container': '#DBFF6D',
+        'dark-tertiary': '#84CFFF',
+        'dark-on-tertiary': '#00344C',
+        'dark-tertiary-container': '#00729F',
+        'dark-on-tertiary-container': '#DBEFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F0D17',
+        'dark-on-background': '#E7E0EF',
+        'dark-surface': '#15121C',
+        'dark-surface-container-lowest': '#0F0D17',
+        'dark-surface-container-low': '#1D1A25',
+        'dark-surface-container': '#211E29',
+        'dark-surface-container-high': '#2C2834',
+        'dark-surface-container-highest': '#37333F',
+        'dark-on-surface': '#E7E0EF',
+        'dark-on-surface-variant': '#CBC3D9',
+        'dark-outline': '#958DA2',
+        'dark-outline-variant': '#494456',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Permanent Marker"', 'sans-serif'],
+        'headline': ['"Permanent Marker"', 'sans-serif'],
+        'title': ['"Spline Sans"', 'sans-serif'],
+        'body': ['"Spline Sans"', 'sans-serif'],
+        'label': ['"Spline Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&amp;family=Sometype+Mono:wght@500&amp;family=Spline+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-surface font-body antialiased selection:bg-accent-lime selection:text-on-accent-lime">
+  <div class="min-h-screen relative overflow-x-hidden flex flex-col">
+
+    <!-- Decorative Organic Top-Left Purple Blob -->
+    <svg class="pointer-events-none absolute top-0 left-0 w-72 h-44 text-accent-purple opacity-90 -z-0" viewBox="0 0 320 180" fill="none" aria-hidden="true">
+      <path d="M0 0H295C275 48 232 82 168 88C108 94 72 135 28 168C14 178 4 180 0 180V0Z" fill="currentColor"></path>
+      <circle cx="242" cy="108" r="7" fill="currentColor"></circle>
+      <path d="M180 116C194 110 208 112 214 122" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Top-Right Coral Loop & Lime Sparkle -->
+    <svg class="pointer-events-none absolute top-28 right-4 md:right-12 w-36 h-36 text-accent-coral opacity-55 -z-0" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+      <path d="M22 92C38 42 74 28 84 58C92 82 54 96 58 64C62 32 104 20 124 44" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+      <circle cx="114" cy="96" r="5" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Mid-Page Left Sky Splash (tucks behind Breakdown card) -->
+    <svg class="pointer-events-none absolute top-[44%] left-0 w-48 h-48 text-accent-sky opacity-65 -z-0 hidden md:block" viewBox="0 0 190 190" fill="none" aria-hidden="true">
+      <path d="M0 24C48 18 86 42 98 82C108 116 142 126 172 156C146 176 88 184 0 184V24Z" fill="currentColor"></path>
+      <circle cx="132" cy="64" r="5" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Mid-Page Right Purple Splash & Scribble -->
+    <svg class="pointer-events-none absolute top-[58%] right-0 w-52 h-52 text-accent-purple opacity-60 -z-0" viewBox="0 0 210 210" fill="none" aria-hidden="true">
+      <path d="M210 24C164 28 134 56 128 96C122 134 92 154 58 176C94 192 152 196 210 196V24Z" fill="currentColor"></path>
+      <path d="M24 64C48 44 82 54 74 82C66 108 36 96 52 72" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Lower-Left Lime Zigzag & Star -->
+    <svg class="pointer-events-none absolute bottom-32 left-2 md:left-8 w-40 h-44 text-accent-lime opacity-45 -z-0" viewBox="0 0 160 180" fill="none" aria-hidden="true">
+      <path d="M18 24L44 46L20 72L52 94L26 122" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      <circle cx="96" cy="52" r="5" fill="currentColor"></circle>
+    </svg>
+
+    <!-- Top Navigation (Shell Parity) -->
+    <header class="relative z-10 w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html" class="font-headline text-title-lg text-on-accent-purple tracking-wide hover:opacity-90 transition-opacity duration-state-change">
+        <span data-design-text-token="title-lg">MODELITE.GA</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#top" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">Home</span>
+        </a>
+        <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" class="font-label text-label-lg text-accent-lime border-b-2 border-accent-lime pb-gutter-xs">
+          <span data-design-text-token="label-lg">Assets</span>
+        </a>
+        <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">About</span>
+        </a>
+        <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#skills" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">Skills</span>
+        </a>
+        <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change pb-gutter-xs">
+          <span data-design-text-token="label-lg">Contact</span>
+        </a>
+      </nav>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-accent-purple text-on-accent-purple transition-transform duration-state-change ease-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Collapsible Quick Nav Drawer -->
+    <div id="mobile-nav" class="hidden relative z-20 w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin pb-gutter-md">
+      <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">Back to Portfolio</a>
+          <a href="#overview" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">Overview</a>
+          <a href="#breakdown" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">Topology &amp; Modifiability</a>
+          <a href="#pack-contents" class="font-label text-label-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">Included Assets</a>
+        </div>
+        <span class="inline-flex items-center gap-gutter-sm font-label text-label-sm text-accent-lime">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-accent-lime" aria-hidden="true"></span>
+          Modelite.ga — Case Study
+        </span>
+      </div>
+    </div>
+
+    <main class="relative z-10 flex-1 w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl pb-section">
+
+      <!-- CONTEXTUAL BACK BAR + CASE STUDY HERO -->
+      <section id="overview" class="pt-gutter-md flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-low border border-dark-outline-variant font-label text-label-md text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Back to Featured Assets</span>
+          </a>
+
+          <span class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-accent-sky text-on-accent-sky font-label text-label-sm">
+            <span data-design-text-token="label-sm">3D Environment Kit • Modify-able</span>
+          </span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div class="relative inline-block">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface uppercase tracking-wide text-balance">
+              SHATTERED CROWN
+            </h1>
+            <svg class="w-64 md:w-96 h-5 text-accent-lime -mt-1" viewBox="0 0 360 20" fill="none" aria-hidden="true">
+              <path d="M4 14C92 6 226 3 354 9" stroke="currentColor" stroke-width="6" stroke-linecap="round"></path>
+            </svg>
+          </div>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            A modular floating-temple 3D environment kit crafted for indie action-adventure games — featuring clean quad topology, non-destructive Blender modifiers, and ready-to-drop Unity &amp; Unreal Engine prefabs.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#pack-contents" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-accent-lime text-on-accent-lime font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">shopping_bag</span>
+              <span data-design-text-token="label-lg">Get Bundle Access</span>
+            </a>
+
+            <a href="#breakdown" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-accent-lime hover:text-accent-lime focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-purple">
+              <span data-design-text-token="label-lg">Inspect Topology Specs</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero 16:9 Showcase Image -->
+        <div class="aspect-[16/9] w-full rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBv7xLMZm3XSNM9zM0Qv6XaKoSkTPbVN2zVCeWSw21ZKZ7uH56i2fvVeZKzKkXJklDdLrIyX102y7dpHwfjU3oy85WjL6r2ZUOgdVRKllFxT1ry2-ZZ8G_9Ph8fHIpCRwyLMhziKhKhapcIp2wEmMamhIx3xqCndAAV16PoJNjg8Ku5tj-qWx-ho1y0HcBvABYCdWfizVRMvLuj5TDxNEX_wgsMHNcaw8Jsx1p8l13u950097CTa0nB8RbQJzDRI4y3" alt="Shattered Crown 3D floating temple environment render" class="w-full h-full object-cover" data-stitch-original-src="072455a26eb93bba===../../images/project_shattered_crown.jpg">
+        </div>
+
+        <!-- 4-Column Key Specs Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-lime uppercase">Polycount</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface tabular-nums">14.2k Tris</span>
+          </div>
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-sky uppercase">Textures</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">4K PBR Maps</span>
+          </div>
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase">Formats</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">FBX / GLTF</span>
+          </div>
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-coral uppercase">License</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Royalty-Free</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHALLENGE & TOPOLOGY BREAKDOWN -->
+      <section id="breakdown" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md text-accent-purple" aria-hidden="true">deployed_code</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">
+            DESIGN &amp; TOPOLOGY
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+          <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">The Indie Bottleneck</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Small game teams often buy 3D environment packs that look great in screenshots but break down in production due to messy triangulated meshes, baked-in lighting, and rigid single-piece geometry.
+            </p>
+          </article>
+
+          <article class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Modify-able Quad Workflow</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Every pillar, ruin arch, and rune blade in Shattered Crown is modeled with clean quad topology and non-destructive bevel modifiers, letting developers swap moss density, stone wear, or emissive colors in seconds.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- INCLUDED IN THIS BUNDLE -->
+      <section id="pack-contents" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">
+            WHAT&#39;S INSIDE
+          </h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-accent-lime">3 Core Asset Categories</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-accent-sky">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">view_in_ar</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">32 Modular 3D Pieces</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Snap-aligned floating island cliffs, temple arches, carved pillars, and the hero rune sword rig ready for level grayboxing and final dressing.
+            </p>
+          </article>
+
+          <article class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-accent-lime">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">texture</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Customizable PBR Maps</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Separate Albedo, Normal, Roughness, and Emissive Rune masks so you can re-tint ancient stone or moss to match your game&#39;s palette.
+            </p>
+          </article>
+
+          <article class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-accent-coral">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">graphic_eq</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Copyright-Free Sound FX</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              12 seamless WAV audio loops including high-altitude wind ambience, ancient stone rumble, and glowing rune hums for commercial use.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- MORE FEATURED ASSETS -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">
+            MORE ASSETS
+          </h2>
+          <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent-lime hover:underline">
+            <span data-design-text-token="label-md">View All Assets</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg items-stretch">
+          <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4XzIBz3EsG3P3_iecj9Z8AMAoeExTCsjB4pYwWijpAM1_JwAk4YLuiPdnLHYSzJ1Ur5RoGUPaIqx1T6Wby_luScDTLyDSqJe_MxulMUVBRKjZptzhKnsqRND4LrBRPmeGVOXrzJVomIvIMWLapxluRQLVGGBTW2lex9RftMaCy2Q10z9tRMPEfumuravGtjdeCfRELODkqlbtTBviv3iDvcLOoz2moktA5LxUKvWBYV15scwzzi2lmdPa7R2sZA" alt="Clockwork Owl modify-able 3D character model" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="aea410867158561d===../../images/project_clockwork_owl.jpg">
+            </div>
+            <header class="p-gutter-md flex items-center justify-between gap-gutter-sm mt-auto">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">CLOCKWORK OWL</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Modify-able 3D Model</p>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant group-hover:text-accent-lime transition-colors duration-state-change" aria-hidden="true">north_east</span>
+            </header>
+          </a>
+
+          <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxo34UWP78-J-j4ZU88Twz9BtY_7UN4fuKavQkJKpYlAO55GHqRgdL4TvDHBg51Ukn7FlV8MsvkyGjfUIgOL71bS1GN_AaTCl1h7oq1Z8An77QaoZoyl4IOXxyVE5_5v0V0bLtK49-dr6czbOcP0jdSuxBn7FRqRr7Tq7cpoL4Tk3oAswm-yTqkGGc1w0WGsc1r7WSzkkvPc3Yq0yIjY6kmmSvD5JD4yS_4ZwHkTs4d-KkbNuglpJw1k_tJA" alt="Neon Fable 2D game art and sprite pack" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="da59c2cd2456e83e===../../images/project_neon_fable.jpg">
+            </div>
+            <header class="p-gutter-md flex items-center justify-between gap-gutter-sm mt-auto">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">NEON FABLE</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">2D Assets &amp; Sprites</p>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant group-hover:text-accent-lime transition-colors duration-state-change" aria-hidden="true">north_east</span>
+            </header>
+          </a>
+
+          <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-dark-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD25fpzSWvuMcDQO4oucDbChGBSjYKJtP5aepMtt6fiiWHFhmtYS03RwQCJmmgXCjLpMW6zLMXcYUxqZpmJoU3FSplYF01IsMILc5ZQhRr76uS9Wq6aGNnZrfNrzsvqoeGE9lUx3J1bO9ZqOqaTPdiCu9sUjdLqD1GY1arAsMB_2CbHXK5eTDCQdW69eX15FwybNee0IVZOixLnCbAT3BJJhdI1tD8JTfJtbdAO2HGaT5paFGPqbKnqu0a0kGY" alt="Moss Hollow stylized PBR textures and copyright-free sound FX pack" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="a7c78a01d8a0b32a===../../images/project_moss_hollow.jpg">
+            </div>
+            <header class="p-gutter-md flex items-center justify-between gap-gutter-sm mt-auto">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">MOSS HOLLOW</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Textures &amp; Sound FX</p>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant group-hover:text-accent-lime transition-colors duration-state-change" aria-hidden="true">north_east</span>
+            </header>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- CONTACT & SOCIAL LINKS FOOTER (Shell Parity) -->
+    <footer id="contact" class="relative z-10 border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="w-full max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Contact Details & Social Links -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div>
+              <p data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface uppercase leading-tight">
+                LET&#39;S BUILD<br>
+                YOUR <span class="text-accent-lime underline decoration-accent-purple decoration-wavy underline-offset-4">GAME!</span>
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant mt-gutter-sm text-pretty max-w-prose">
+                Need custom 3D models, modify-able game assets, or bundle licensing for your indie studio? Send a message anytime.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <a href="mailto:edo.wiradana@modelite.ga" class="inline-flex items-center gap-gutter-md font-body text-body-md text-dark-on-surface hover:text-accent-lime transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg text-accent-lime" aria-hidden="true">mail</span>
+                <span data-design-text-token="body-md">edo.wiradana@modelite.ga</span>
+              </a>
+              <div class="inline-flex items-center gap-gutter-md font-body text-body-md text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-lg text-accent-sky" aria-hidden="true">badge</span>
+                <span data-design-text-token="body-md">I Komang Edo Wiradana • NIM 131620260005</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase tracking-wider">Social Links</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+                  <span data-design-text-token="label-sm">ArtStation</span>
+                </a>
+                <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">stadia_controller</span>
+                  <span data-design-text-token="label-sm">Itch.io</span>
+                </a>
+                <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#showreel" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_display</span>
+                  <span data-design-text-token="label-sm">YouTube</span>
+                </a>
+                <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#about" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface hover:border-accent-lime hover:text-accent-lime transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+                  <span data-design-text-token="label-sm">LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="lg:col-span-7 rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg">
+            <form id="contact-form" onsubmit="event.preventDefault(); document.getElementById(&#39;contact-success&#39;).classList.remove(&#39;hidden&#39;); this.reset();" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Full Name</span>
+                  <input type="text" name="fullName" required placeholder="Alex Rivera" class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Email</span>
+                  <input type="email" name="email" required placeholder="alex@indiedev.io" class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Subject</span>
+                <input type="text" name="subject" required placeholder="Custom 3D Asset Bundle Inquiry" class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Message</span>
+                <textarea name="message" rows="3" required placeholder="Tell me about your game or asset needs..." class="rounded-md bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-accent-lime focus:ring-1 focus:ring-accent-lime focus:outline-none"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-accent-lime text-on-accent-lime font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lime">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Send Message</span>
+                </button>
+
+                <span id="contact-success" role="status" class="hidden inline-flex items-center gap-gutter-xs font-label text-label-md text-accent-lime">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                  Message sent to Edo!
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Bottom Copyright, Quick Links & Back to Top -->
+        <div class="pt-gutter-lg border-t border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            © 2026 I Komang Edo Wiradana — Modelite.ga. All rights reserved.
+          </span>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#top" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">Home</a>
+            <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#projects" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">Assets</a>
+            <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#skills" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">Skills</a>
+            <a href="../edo-punny-portfolio/EdoPunnyPortfolio.html#about" class="font-label text-label-sm text-dark-on-surface-variant hover:text-accent-lime transition-colors duration-state-change">About</a>
+          </div>
+
+          <a href="#overview" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-accent-lime hover:underline">
+            <span data-design-text-token="label-sm">Back to Top</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
